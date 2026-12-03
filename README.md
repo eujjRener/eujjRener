@@ -20,7 +20,7 @@ Estou migrando para o desenvolvimento back-end, unindo a visão de processos de 
 
 # 🌐 Contato
 
-[![LinkedIn]([[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/SEU-PERFIL](https://www.linkedin.com/in/jonathan-rener-ponciano-569629254/)](https://www.linkedin.com/in/jonathan-rener-ponciano-569629254/))
+[![LinkedIn] (https://www.linkedin.com/in/jonathan-rener-ponciano-569629254/)
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://www.instagram.com/johnponciano/)
 
 # 📊 GitHub Stats
